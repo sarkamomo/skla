@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMP Negeri 1 Nusantara — Cerdas, Kreatif, Berkarakter</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#beranda" class="navbar-brand">
+                <div class="logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">SMP Negeri 1 Nusantara</span>
+                    <span class="brand-tagline">Cerdas · Kreatif · Berkarakter</span>
+                </div>
+            </a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#beranda" class="nav-link active">Beranda</a></li>
+                <li class="nav-item"><a href="#profil" class="nav-link">Profil</a></li>
+                <li class="nav-item"><a href="#ekskul" class="nav-link">Kesiswaan</a></li>
+                <li class="nav-item"><a href="#galeri" class="nav-link">Galeri</a></li>
+                <li class="nav-item"><a href="#berita" class="nav-link">Berita</a></li>
+                <li class="nav-item"><a href="#kontak" class="nav-link">Kontak</a></li>
+                <li class="nav-item nav-item-ppdb">
+                    <a href="#ppdb" class="nav-link ppdb-btn">
+                        <i class="fas fa-user-plus"></i> PPDB 2026
+                    </a>
+                </li>
+            </ul>
+
+            <button class="burger-menu" id="burgerMenu" aria-label="Toggle menu">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO SECTION ======================== -->
+    <section class="hero" id="beranda">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+            <span class="hero-badge">🎓 Terakreditasi A</span>
+            <h1 class="hero-title">
+                Selamat Datang di<br>
+                <span class="hero-highlight">SMP Negeri 1 Nusantara</span>
+            </h1>
+            <p class="hero-subtitle">
+                "Membangun Generasi Cerdas, Kreatif, dan Berkarakter untuk Masa Depan Gemilang"
+            </p>
+            <div class="hero-buttons">
+                <a href="#ppdb" class="btn btn-primary btn-lg">
+                    <i class="fas fa-user-plus"></i> Info Pendaftaran (PPDB)
+                </a>
+                <a href="#profil" class="btn btn-outline btn-lg">
+                    <i class="fas fa-play-circle"></i> Tur Sekolah
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat-item">
+                    <span class="hero-stat-number">950+</span>
+                    <span class="hero-stat-label">Siswa Aktif</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-number">60+</span>
+                    <span class="hero-stat-label">Guru & Staf</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat-item">
+                    <span class="hero-stat-number">25+</span>
+                    <span class="hero-stat-label">Tahun Berdiri</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <a href="#profil">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ======================== PROFIL / VISI MISI ======================== -->
+    <section class="section profil" id="profil">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Tentang Kami</span>
+                <h2 class="section-title">Profil Sekolah</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="profil-grid">
+                <div class="profil-image">
+                    <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=600&h=400&fit=crop" alt="Gedung Sekolah">
+                    <div class="profil-image-badge">
+                        <i class="fas fa-award"></i>
+                        <span>Sekolah Adiwiyata</span>
+                    </div>
+                </div>
+                <div class="profil-content">
+                    <h3>Visi Sekolah</h3>
+                    <p class="visi-text">
+                        "Terwujudnya peserta didik yang beriman, bertaqwa, cerdas, terampil, mandiri, berwawasan global, dan berbudaya lingkungan."
+                    </p>
+                    <h3>Misi Sekolah</h3>
+                    <ul class="misi-list">
+                        <li><i class="fas fa-check-circle"></i> Meningkatkan keimanan dan ketaqwaan melalui pembelajaran agama</li>
+                        <li><i class="fas fa-check-circle"></i> Mengembangkan potensi akademik dan non-akademik siswa</li>
+                        <li><i class="fas fa-check-circle"></i> Menerapkan pembelajaran berbasis teknologi dan inovasi</li>
+                        <li><i class="fas fa-check-circle"></i> Menciptakan lingkungan sekolah yang bersih, hijau, dan sehat</li>
+                        <li><i class="fas fa-check-circle"></i> Membangun kerjasama harmonis antara sekolah, orang tua, dan masyarakat</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== EKSTRAKURIKULER ======================== -->
+    <section class="section ekskul" id="ekskul">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Kesiswaan</span>
+                <h2 class="section-title">Ekstrakurikuler</h2>
+                <p class="section-subtitle">Kembangkan bakat dan minatmu bersama kami!</p>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="ekskul-grid">
+                <!-- Card 1 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon pramuka">
+                        <i class="fas fa-campground"></i>
+                    </div>
+                    <h4>Pramuka</h4>
+                    <p>Membentuk jiwa kepemimpinan, kemandirian, dan semangat petualangan.</p>
+                    <span class="ekskul-tag">Wajib</span>
+                </div>
+                <!-- Card 2 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon osis">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h4>OSIS</h4>
+                    <p>Wadah organisasi siswa untuk belajar demokrasi dan kepemimpinan.</p>
+                    <span class="ekskul-tag">Organisasi</span>
+                </div>
+                <!-- Card 3 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon paskibra">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h4>Paskibra</h4>
+                    <p>Melatih kedisiplinan, kebersamaan, dan semangat kebangsaan.</p>
+                    <span class="ekskul-tag">Unggulan</span>
+                </div>
+                <!-- Card 4 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon pmr">
+                        <i class="fas fa-plus-circle"></i>
+                    </div>
+                    <h4>PMR</h4>
+                    <p>Palang Merah Remaja — belajar pertolongan pertama dan kepedulian sosial.</p>
+                    <span class="ekskul-tag">Sosial</span>
+                </div>
+                <!-- Card 5 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon musik">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h4>Seni Musik</h4>
+                    <p>Ekspresikan kreativitasmu melalui musik, band, dan paduan suara.</p>
+                    <span class="ekskul-tag">Seni</span>
+                </div>
+                <!-- Card 6 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon robotik">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4>Klub Sains & Robotik</h4>
+                    <p>Jelajahi dunia teknologi, coding, dan pembuatan robot sederhana.</p>
+                    <span class="ekskul-tag">STEM</span>
+                </div>
+                <!-- Card 7 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon basket">
+                        <i class="fas fa-basketball-ball"></i>
+                    </div>
+                    <h4>Basket</h4>
+                    <p>Olahraga tim yang melatih kekompakan, kecepatan, dan strategi.</p>
+                    <span class="ekskul-tag">Olahraga</span>
+                </div>
+                <!-- Card 8 -->
+                <div class="ekskul-card" data-tilt>
+                    <div class="ekskul-card-icon jurnalis">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h4>Jurnalistik</h4>
+                    <p>Belajar menulis, fotografi, dan membuat majalah dinding sekolah.</p>
+                    <span class="ekskul-tag">Literasi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== GALERI ======================== -->
+    <section class="section galeri" id="galeri">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Dokumentasi</span>
+                <h2 class="section-title">Galeri Kegiatan</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="galeri-grid">
+                <div class="galeri-item galeri-large">
+                    <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=800&h=500&fit=crop" alt="Kegiatan Belajar">
+                    <div class="galeri-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Kegiatan Belajar Mengajar</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=300&fit=crop" alt="Upacara">
+                    <div class="galeri-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Upacara Bendera</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?w=400&h=300&fit=crop" alt="Perpustakaan">
+                    <div class="galeri-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Perpustakaan</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&h=300&fit=crop" alt="Lab Komputer">
+                    <div class="galeri-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Laboratorium Komputer</span>
+                    </div>
+                </div>
+                <div class="galeri-item">
+                    <img src="https://images.unsplash.com/photo-1571974599782-87624638275e?w=400&h=300&fit=crop" alt="Lapangan">
+                    <div class="galeri-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Lapangan Olahraga</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== PPDB ======================== -->
+    <section class="section ppdb" id="ppdb">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Pendaftaran</span>
+                <h2 class="section-title">PPDB 2026/2027</h2>
+                <p class="section-subtitle">Penerimaan Peserta Didik Baru — Jalur Pendaftaran</p>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="ppdb-timeline">
+                <!-- Step 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">1</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="timeline-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h4>Pendaftaran Online</h4>
+                            <p>Daftar melalui website resmi PPDB atau datang langsung ke sekolah. Siapkan berkas: Akta Kelahiran, Kartu Keluarga, Ijazah SD, dan Surat Keterangan Lulus.</p>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 1 - 20 Juni 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">2</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="timeline-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h4>Verifikasi Berkas</h4>
+                            <p>Panitia akan memverifikasi kelengkapan dan keabsahan berkas pendaftaran secara online maupun offline.</p>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 21 - 25 Juni 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">3</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="timeline-icon">
+                                <i class="fas fa-route"></i>
+                            </div>
+                            <h4>Seleksi Jalur Zonasi</h4>
+                            <p>Prioritas bagi calon siswa yang berdomisili dalam radius zonasi terdekat dari sekolah. Dilengkapi dengan bukti KTP orang tua/wali.</p>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 26 - 28 Juni 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">4</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="timeline-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h4>Seleksi Jalur Prestasi</h4>
+                            <p>Bagi siswa berprestasi di bidang akademik maupun non-akademik (olahraga, seni, sains) tingkat kabupaten/provinsi/nasional.</p>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 26 - 28 Juni 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 5 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">5</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="timeline-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h4>Jalur Afirmasi</h4>
+                            <p>Untuk calon siswa dari keluarga ekonomi tidak mampu, penyandang disabilitas, dan anak tenaga kerja. Kuota minimal 15%.</p>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 26 - 28 Juni 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Step 6 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <span class="timeline-number">6</span>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-card">
+                            <div class="timeline-icon">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <h4>Pengumuman Hasil Seleksi</h4>
+                            <p>Hasil seleksi diumumkan melalui website resmi dan papan pengumuman sekolah. Siswa yang diterima wajib daftar ulang.</p>
+                            <span class="timeline-date"><i class="fas fa-calendar"></i> 30 Juni 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ppdb-cta">
+                <a href="#" class="btn btn-primary btn-lg pulse-animation">
+                    <i class="fas fa-laptop"></i> Daftar PPDB Online Sekarang
+                </a>
+                <p class="ppdb-note"><i class="fas fa-info-circle"></i> Pendaftaran gratis, tidak dipungut biaya apapun.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== STATISTIK ======================== -->
+    <section class="section statistik" id="statistik">
+        <div class="statistik-overlay"></div>
+        <div class="container">
+            <div class="statistik-grid">
+                <div class="statistik-item">
+                    <div class="statistik-icon">
+                        <i class="fas fa-chalkboard"></i>
+                    </div>
+                    <div class="statistik-number" data-target="24">0</div>
+                    <div class="statistik-label">Ruang Kelas</div>
+                </div>
+                <div class="statistik-item">
+                    <div class="statistik-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <div class="statistik-number" data-target="6">0</div>
+                    <div class="statistik-label">Ruang Laboratorium</div>
+                </div>
+                <div class="statistik-item">
+                    <div class="statistik-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="statistik-number" data-target="950">0</div>
+                    <div class="statistik-label">Total Siswa</div>
+                </div>
+                <div class="statistik-item">
+                    <div class="statistik-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <div class="statistik-number" data-target="62">0</div>
+                    <div class="statistik-label">Guru & Staf</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== BERITA & PENGUMUMAN ======================== -->
+    <section class="section berita" id="berita">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Informasi</span>
+                <h2 class="section-title">Berita & Pengumuman</h2>
+                <p class="section-subtitle">Kabar terbaru dari SMP Negeri 1 Nusantara</p>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="berita-grid">
+                <!-- Berita 1 -->
+                <article class="berita-card">
+                    <div class="berita-image">
+                        <img src="https://images.unsplash.com/photo-1596496050827-8299e0220de1?w=500&h=300&fit=crop" alt="Juara Olimpiade">
+                        <span class="berita-category prestasi">Prestasi</span>
+                    </div>
+                    <div class="berita-content">
+                        <div class="berita-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 10 Mei 2026</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                        </div>
+                        <h3>🏆 Siswa Raih Emas di Olimpiade Matematika Nasional</h3>
+                        <p>Ananda Rizky Pratama kelas IX-A berhasil meraih medali emas dalam Olimpiade Matematika Nasional 2026 yang diselenggarakan di Jakarta.</p>
+                        <a href="#" class="berita-link">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <!-- Berita 2 -->
+                <article class="berita-card">
+                    <div class="berita-image">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c8f1?w=500&h=300&fit=crop" alt="Jadwal Ujian">
+                        <span class="berita-category pengumuman">Pengumuman</span>
+                    </div>
+                    <div class="berita-content">
+                        <div class="berita-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 5 Mei 2026</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                        </div>
+                        <h3>📝 Jadwal Ujian Akhir Semester Genap 2026</h3>
+                        <p>Ujian Akhir Semester Genap akan dilaksanakan pada tanggal 9 - 14 Juni 2026. Siswa diharapkan mempersiapkan diri dengan baik.</p>
+                        <a href="#" class="berita-link">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <!-- Berita 3 -->
+                <article class="berita-card">
+                    <div class="berita-image">
+                        <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?w=500&h=300&fit=crop" alt="Study Tour">
+                        <span class="berita-category kegiatan">Kegiatan</span>
+                    </div>
+                    <div class="berita-content">
+                        <div class="berita-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 28 April 2026</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                        </div>
+                        <h3>🚌 Study Tour ke Museum Geologi & ITB Bandung</h3>
+                        <p>Seluruh siswa kelas VII dan VIII mengikuti kegiatan study tour edukatif ke Museum Geologi dan kampus ITB Bandung.</p>
+                        <a href="#" class="berita-link">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <!-- Berita 4 -->
+                <article class="berita-card">
+                    <div class="berita-image">
+                        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500&h=300&fit=crop" alt="Juara Basket">
+                        <span class="berita-category prestasi">Prestasi</span>
+                    </div>
+                    <div class="berita-content">
+                        <div class="berita-meta">
+                            <span><i class="fas fa-calendar-alt"></i> 20 April 2026</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                        </div>
+                        <h3>🏀 Tim Basket Juara 1 Turnamen Antar SMP Se-Kabupaten</h3>
+                        <p>Tim Basket SMPN 1 Nusantara berhasil menjadi juara pertama dalam turnamen basket antar SMP se-Kabupaten 2026.</p>
+                        <a href="#" class="berita-link">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== KONTAK & LOKASI ======================== -->
+    <section class="section kontak" id="kontak">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Hubungi Kami</span>
+                <h2 class="section-title">Kontak & Lokasi</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="kontak-grid">
+                <!-- Formulir -->
+                <div class="kontak-form-wrapper">
+                    <h3><i class="fas fa-envelope"></i> Kirim Pesan</h3>
+                    <form class="kontak-form" id="kontakForm" novalidate>
+                        <div class="form-group">
+                            <label for="nama">Nama Lengkap <span class="required">*</span></label>
+                            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                            <span class="error-msg" id="namaError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                            <span class="error-msg" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subjek">Subjek</label>
+                            <select id="subjek" name="subjek">
+                                <option value="">-- Pilih Subjek --</option>
+                                <option value="ppdb">Pertanyaan PPDB</option>
+                                <option value="akademik">Informasi Akademik</option>
+                                <option value="umum">Pertanyaan Umum</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="pesan">Pesan <span class="required">*</span></label>
+                            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                            <span class="error-msg" id="pesanError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fas fa-paper-plane"></i> Kirim Pesan
+                        </button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <i class="fas fa-check-circle"></i>
+                        <p>Pesan Anda berhasil dikirim! Kami akan segera merespons.</p>
+                    </div>
+                </div>
+
+                <!-- Info Kontak -->
+                <div class="kontak-info-wrapper">
+                    <div class="kontak-info">
+                        <div class="kontak-info-item">
+                            <div class="kontak-info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Jl. Pendidikan No. 123, Kec. Nusantara, Kab. Sejahtera, Jawa Barat 40123</p>
+                            </div>
+                        </div>
+                        <div class="kontak-info-item">
+                            <div class="kontak-info-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Telepon</h4>
+                                <p>(022) 1234-5678</p>
+                            </div>
+                        </div>
+                        <div class="kontak-info-item">
+                            <div class="kontak-info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@smpn1nusantara.sch.id</p>
+                            </div>
+                        </div>
+                        <div class="kontak-info-item">
+                            <div class="kontak-info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Jam Operasional</h4>
+                                <p>Senin - Jumat: 07.00 - 15.00 WIB<br>Sabtu: 07.00 - 12.00 WIB</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Media Sosial</h4>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon instagram" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-icon youtube" aria-label="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="#" class="social-icon facebook" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-icon tiktok" aria-label="TikTok">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps Placeholder -->
+                    <div class="map-wrapper">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.0!2d107.6!3d-6.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTQnMDAuMCJTIDEwN8KwMzYnMDAuMCJF!5e0!3m2!1sid!2sid!4v1600000000000!5m2!1sid!2sid"
+                            width="100%"
+                            height="250"
+                            style="border:0; border-radius: 12px;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Lokasi Sekolah">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-brand">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>SMP Negeri 1 Nusantara</span>
+                        </div>
+                        <p>Membangun generasi cerdas, kreatif, dan berkarakter sejak tahun 2001. Terakreditasi A oleh BAN-SM.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Tautan Cepat</h4>
+                        <ul>
+                            <li><a href="#beranda"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+                            <li><a href="#profil"><i class="fas fa-chevron-right"></i> Profil Sekolah</a></li>
+                            <li><a href="#ekskul"><i class="fas fa-chevron-right"></i> Ekstrakurikuler</a></li>
+                            <li><a href="#ppdb"><i class="fas fa-chevron-right"></i> PPDB 2026</a></li>
+                            <li><a href="#berita"><i class="fas fa-chevron-right"></i> Berita</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Akademik</h4>
+                        <ul>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Kurikulum Merdeka</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Kalender Akademik</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> E-Learning</a></li>
+                            <li><a href="#"><i class="fas fa-chevron-right"></i> Perpustakaan Digital</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Kontak</h4>
+                        <ul class="footer-contact">
+                            <li><i class="fas fa-map-marker-alt"></i> Jl. Pendidikan No. 123</li>
+                            <li><i class="fas fa-phone"></i> (022) 1234-5678</li>
+                            <li><i class="fas fa-envelope"></i> info@smpn1nusantara.sch.id</li>
+                            <li><i class="fas fa-globe"></i> www.smpn1nusantara.sch.id</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 SMP Negeri 1 Nusantara. Seluruh hak cipta dilindungi undang-undang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
